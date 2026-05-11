@@ -1,0 +1,2 @@
+kind,min_answers,ignored_questions,ignored_count,within_question_agg,across_questions_agg,n,r,p,abs_r,significant_p_lt_0_05
+spearman,0,"4,5,6",3,mean,median,44,0.3167629421831167,0.0361743021472303,0.3167629421831167,True
